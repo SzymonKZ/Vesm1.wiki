@@ -4,6 +4,8 @@ Logo:
 https://github.com/SzymonKZ/Vesm1/blob/main/logo%20Szymon.svg
 
 
+Nafnspjald:
+https://github.com/SzymonKZ/Vesm1/blob/main/nafnspjald.svg
 
 
 Box:
