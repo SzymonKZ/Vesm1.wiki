@@ -1,6 +1,7 @@
 # Verkefni 1
 
-Logo:
+Logo: #Ég notaði stjörnu, hringi sem ég bluraði og texta til að b
+búa það til. 
 https://github.com/SzymonKZ/Vesm1/blob/main/Logo.svg
 
 
